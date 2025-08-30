@@ -1,0 +1,23 @@
+{
+  "name": "machisappo",
+  "version": "1.0.0",
+  "description": "困りごとマップアプリ - 地域住民の助け合いプラットフォーム",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "dev-admin": "concurrently \"npm run server\" \"npm run client\" \"npm run admin\"",
+    "start": "concurrently \"npm run server\" \"npm run client\" \"npm run admin\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "admin": "cd admin && npm run dev",
+    "build": "cd client && npm run build",
+    "build-admin": "cd admin && npm run build",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install && cd ../admin && npm install"
+  },
+  "keywords": ["助け合い", "マップ", "地域", "ボランティア"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
